@@ -10,3 +10,12 @@
 * Requiere el JDK (Java Development Kit) 
 * Los archivos se guardan como .java
 * La compilación manual se realiza con el comando javac y se ejecuta con MyProgram
+
+### OPERADORES EN JAVA
+* Aritméticos: “+, -, *, /, %”
+* De asignación: “+=, -=, *=, /=, %=”
+* Relacionales: “<, >, ==, ¡=, <=, >=”
+* Lógicos: “&&, ||, ¡, &, |”
+* Otros: unitarios (+ y -), instanceof, incrementales (++, --), concatenación + (para strings) 
+* Tipos de datos: byte (números de 8-bits), short (números de 16-bits), int (números de 32-bits), float (Número flotante de 32-bits), double (número flotante de 64-bits), char (carácter Unicode de 16 bits), strings u objetos, boolean (true/false)
+
