@@ -5,7 +5,7 @@
 * OPERACIONES: Para hacer referencia a un elemento en específico, se utiliza el índice. Usualmente se opera en un array con el ciclo For.
 
 ### CLASE VECTOR.
-* Implemente un arreglo y permite a la maquina virtual de java administrar su tamaño.
+* Implementa un arreglo y permite a la maquina virtual de java administrar su tamaño.
 * Una instancia de esta clase puede almacenar cualquier tipo de objeto de java valido.
 * OPERACIONES: Añadir y remover, determinar tamaño, acceder a elementos.
 
