@@ -1,0 +1,1 @@
+* Similar a una lista simple y doble, pero el inicio y el fin de la lista estan unidos
