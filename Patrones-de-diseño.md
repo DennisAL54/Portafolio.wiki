@@ -26,3 +26,11 @@ FACADE
 * Necesidad de estructurar un entorno de programación y reducir su complejidad
 * Se usa cuando se necesita una interfaz simple
 * También cuando se requiere desacoplar un sistema de sus clientes
+
+ADAPTER
+
+* Proviene de "Adaptar"
+* Se usa para transformar de una interfaz a otra
+* Permite a clases incompatibles por interfaz trabajar juntas
+* Recomendable usarse cuando se desea usar una clase existente pero en otra interfaz
+
