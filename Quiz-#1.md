@@ -1,1 +1,1 @@
-Quiz realizado el viernes 2 de septiembre, Se evaluó conocimiento general sobre programación en java
+Quiz realizado el viernes 30 de agosto, Se evaluó conocimiento general sobre programación en java
