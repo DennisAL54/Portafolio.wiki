@@ -1,6 +1,6 @@
 * Similar a una lista simple y doble, pero el inicio y el fin de la lista están unidos
 
-`public class CircularLinkedList<E> {
+` public class CircularLinkedList<E> {
 
 
 
@@ -262,4 +262,4 @@
 
     }
 
-}`
+} `
