@@ -5,6 +5,8 @@
 * Limitaciones (Cambiar el tamaño de un array es un proceso duro)
 * Las matrices son arrays en 2 dimensiones
 
+### Código
+
 `public class testArray {
 
 
