@@ -1,0 +1,1 @@
+Se realizó un quiz sobre patrones de diseño
