@@ -20,4 +20,11 @@
 
 * Elige un elemento y lo compara con el resto en reversa (De su posición al inicio)
 * El elemento se "inserta" en la posición que le corresponde
-* 
+
+### Shell Sort
+
+* Propuesto por Donald L. Shell en 1959
+* Basado en Insertion Sort, pero con características que aumentan dramáticamente su rendimiento
+* Bueno para Arrays de tamaño medio
+
+
