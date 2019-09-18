@@ -1,1 +1,1 @@
-Se realizó un quiz sobre patrones de diseño
+Se realizó un quiz el 13 de septiembre sobre patrones de diseño
