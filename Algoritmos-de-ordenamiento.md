@@ -95,7 +95,7 @@ public class SelectionSort {
 
 }`
 
-### Buble Sort
+### Bubble Sort
 
 `
 public class BubbleSort {
