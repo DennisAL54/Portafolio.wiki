@@ -63,12 +63,31 @@ Tiempo (CPU)
 * Clasificación por tiempo
 * Analiza el crecimiento
 
-¿Que es tiempo?
+### ¿Que es tiempo?
 
 * Tiempo de reloj
 * CPU
 * Numero de instrucciones ejecutadas
 
+### Tiempo constante
+Algunas operaciones que usan un tiempo constante:
+* Asignar un valor a una variable
+* Insertar un elemento a un array
+* Eliminar un elemento de un array
+* Eliminar un valor de un hash vía llave
+### Tiempo logarítmico
+* Crece más lento entre más grande sea N
+* Ejemplos: Búsqueda binaria, insertar o eliminar de un heap
+### Tiempo linear
+* Asume que el estamento dentro del loop es 0(1)
+* For normal
+### Tiempo linearítmico
+* Son capaces de un buen desempeño con grandes conjuntos de datos
+* Ejemplos: HeapSort, MergeSort, QuickSort
+### Tiempo cuadrático
+* Aplica búsqueda lineal (A una matriz)
+* Complejidad de tiempo alta (Como en quicksort)
+* Insertion Sort
 ### Velocidad de reloj
 
 * Frecuencia del CPU
