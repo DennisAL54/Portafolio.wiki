@@ -58,8 +58,16 @@
 * Zag-Zag. Es un hijo derecho de un hijo derecho. Genera un árbol mejor balanceado
 ### Operaciones
 * Inserción: Se inserta un ítem y se realiza splay, el nodo se vuelve la raíz del árbol
-* Buscar: El último nodo es encontrado y se realiza splay, si el elemento es encontrado se le hace spaly, si no, se le hace splay al último nodo comparado
+* Buscar: El último nodo es encontrado y se realiza splay, si el elemento es encontrado se le hace splay, si no, se le hace splay al último nodo comparado
 * FindMin y FindMax: FindMin recorre el árbol por la izquierda y FindMax por la derecha hasta que ya no se pueda más. Cuando el nodo mayor o menor es encontrado, se le hace splay.
 * Remover: Encuentra el nodo a borrar y lo lleva a la raíz. Luego lo borra dejando 2 sub árboles. Estos árboles se pueden unir luego con una función llamada "Join"
 # Árbol N-ario
+* Como su nombre lo dice puede tener N cantidad de hijos
+* Más complejos que los binarios, pero comparten conceptos
+* Se les llama no-binarios, generales o k-any
+* Se implementa una lista de elementos para acceder a los hijos de un nodo
 # B-trees
+* Mantiene el árbol ordenado
+* Permite las búsquedas, accesos secuenciales, inserciones y eliminaciones en tiempo logarítmico
+* Asume que todos los datos están en la memoria de la máquina
+* Cuando los datos crecen, deben ser guardados en el disco
