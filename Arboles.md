@@ -116,3 +116,10 @@
 * Usa espacios más eficientemente, la inserción es más lenta
 * ¿Como funciona la inserción?
 * - Se resiste a hacer split, hace notaciones locales
+# Expression trees
+* Una aplicación importante del árbol binario
+* Propiedades:
+* - Cada hoja es un operando
+* - La raíz y los nodos internos son operadores
+* - Cada subárbol es una subexpresión con raíz como el operador
+* Son usados en compiladores
