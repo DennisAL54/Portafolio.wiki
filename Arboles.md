@@ -67,7 +67,52 @@
 * Se les llama no-binarios, generales o k-any
 * Se implementa una lista de elementos para acceder a los hijos de un nodo
 # B-trees
-* Mantiene el árbol ordenado
-* Permite las búsquedas, accesos secuenciales, inserciones y eliminaciones en tiempo logarítmico
-* Asume que todos los datos están en la memoria de la máquina
-* Cuando los datos crecen, deben ser guardados en el disco
+¿Que es un B-tree?
+* Un Árbol perfectamente balanceado
+* Los nodos son llamados Páginas
+* El objetivo es reducir la profundidad y el acceso a disco
+### Propiedades
+* La raíz no es una hoja, máximo de m ramas pero no menos de 2 hijos
+* Todas las no-hojas deben tener entre m/2 y m hijos
+* Una no-hoja con n-1 llaves deben tener n hijos
+* Todos los nodos (a excepción de la raíz) debe tener al menos (m/2)-1 llaves y máximo m-1 llaves
+* Todos los valores de llave dentro de un nodo deben estar en orden ascendente
+* Todas las hojas deben estar al mismo nivel
+### Método insert
+* Tenga en cuenta que crece hacia arriba desde la raíz
+* Pasos
+*  - Buscar la llave para insertar, habrá un path determinado ppr las llaves
+*  - Si la llave no está en el árbol, el path terminará en una hoja
+*  - Si la hoja no está llena, la inserción posible
+*  - Si está llena, hará un Split
+***
+*  - Splitting involucra:
+*    - Separar un nodo en mitades al mismo nivel
+*    - La llave del medio se va hacia arriba en el path de búsqueda repitiendo el proceso de inserción en el nodo precedente
+*    - La ascensión de la llave del medio puede propagarse hasta la raíz
+### Delete
+* Es análogo a insertar pero más complejo
+* Se debe asegurar que un nodo no quede demasiado pequeño
+* Hay 3 casos para eliminar una llave:
+*  - La llave está en un nodo que tiene más que (m/2)-1 llaves: Se elimina
+*  - La llave está en un nodo que no es una hoja: Se elimina, Se reemplaza con la llave más alta a la izquierda de la llave borrada, si las llaves que van a ser usadas para reemplazar a la eliminada pertenecen a un nodo con la cantidad mínima, se unen 2 nodos mínimos
+*  - La llave está en un nodo que tiene igual que (m/2)-1 llaves
+***
+# Variaciones del B-tree
+# B+ tree
+### Ventajas
+* Los registros pueden ser buscados en un numero igual de acceso al disco
+* La altura del árbol se mantiene balanceada
+* Podemos acceder a la data secuencialmente y directamente
+* Las llaves son usadas para indexar
+* Más rápidas búsquedas debido a que la data está guardada en las hojas únicamente
+# B* tree
+* Variación del B-tree
+* - Todos los nodos excepto la raíz tienen un máximo de m hijos
+* - Cada nodo, excepto la raíz y hojas, tienen al menos (2m-1) hijos
+* - La raíz tiene mínimo 2 y máximo ((2m-2)/3)+1 hijos 
+* - Todas las hojas están al mismo nivel
+* - Una hoja con k hijos contiene k-1 llaves
+* Usa espacios más eficientemente, la inserción es más lenta
+* ¿Como funciona la inserción?
+* - Se resiste a hacer split, hace notaciones locales
