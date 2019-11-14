@@ -1,0 +1,1 @@
+Se realiza la actividad #2 referente a Big-O
